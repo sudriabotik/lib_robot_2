@@ -19,6 +19,7 @@ add_library(${CMAKE_PROJECT_NAME} STATIC)
 target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
 
 	${CMAKE_CURRENT_LIST_DIR}/inc/
+	${CMAKE_CURRENT_LIST_DIR}/cglm/include/
 )
 
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE
