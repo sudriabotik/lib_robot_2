@@ -3,6 +3,8 @@ project(LR VERSION 0.1.0 LANGUAGES C)
 
 option(DEBUG "enable compiler debug flags and a DEBUG preprocessor definition" OFF)
 
+message("\n## Lib Robot 2\n")
+
 if (DEBUG)
 set(LR_COMPILER_FLAGS "-g -Wall -Wextra -Wno-unused-parameter -u _printf_float")
 else()
@@ -15,6 +17,11 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS TRUE)
 
 set(CMAKE_PROJECT_NAME lr)
 add_library(${CMAKE_PROJECT_NAME} STATIC)
+
+set(LR_INCLUDE_DIRECTORIES 
+	${CMAKE_CURRENT_LIST_DIR}/inc/
+	PARENT_SCOPE
+	)
 
 target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
 
