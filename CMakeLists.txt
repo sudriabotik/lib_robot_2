@@ -18,12 +18,7 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS TRUE)
 set(CMAKE_PROJECT_NAME lr)
 add_library(${CMAKE_PROJECT_NAME} STATIC)
 
-set(LR_INCLUDE_DIRECTORIES 
-	${CMAKE_CURRENT_LIST_DIR}/inc/
-	PARENT_SCOPE
-	)
-
-target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
+target_include_directories(${CMAKE_PROJECT_NAME} PUBLIC
 
 	${CMAKE_CURRENT_LIST_DIR}/inc/
 	${CMAKE_CURRENT_LIST_DIR}/cglm/include/
@@ -32,5 +27,6 @@ target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE
 
 	${CMAKE_CURRENT_LIST_DIR}/src/lr_mathfunc.c
+	${CMAKE_CURRENT_LIST_DIR}/src/lr_ld06.c
 )
 
