@@ -12,7 +12,7 @@
  * ect
  */
 
-struct lr_vector2f
+struct __attribute__((packed)) lr_vector2f
 {
 	float x;
 	float y;
@@ -35,7 +35,8 @@ struct lr_vector2f lr_vector2f_add(struct lr_vector2f v1,
 struct lr_vector2f lr_vector2f_sub(struct lr_vector2f v1,
 								   struct lr_vector2f v2);
 
-float lr_normalize_angle(float angle);
+float lr_normalize_angle_rad(float angle);
+float lr_normalize_angle_deg(float angle);
 struct lr_vector2f lr_normalize_dir(struct lr_vector2f dir);
 
 float lr_dir_to_angle(struct lr_vector2f dir);

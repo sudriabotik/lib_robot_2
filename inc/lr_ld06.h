@@ -4,7 +4,7 @@
 #include <stdint.h>
 
 // credit to https://github.com/Robot-Maker-SAS/LD06 (MIT license)
-// for the structures and statemachine allowing to decode the frame.
+// these are the structures and the statemachine allowing to decode the frame.
 // The names have been changed for consistency with the rest of the library.
 
 #define LD06_FRAME_HEADER 0x54

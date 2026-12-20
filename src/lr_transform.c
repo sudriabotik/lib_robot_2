@@ -12,12 +12,21 @@ struct lr_vector2f lr_vector2f_sub(struct lr_vector2f v1,
 								   struct lr_vector2f v2)
 { return (struct lr_vector2f){.x = v1.x - v2.x, .y = v1.y - v2.y}; }
 
-float lr_normalize_angle(float angle)
+float lr_normalize_angle_rad(float angle)
 {
 	while (angle >= M_PI)
 		angle -= 2 * M_PI;
 	while (angle < M_PI)
 		angle += 2 * M_PI;
+	return angle;
+}
+
+float lr_normalize_angle_deg(float angle)
+{
+	while (angle >= 180)
+		angle -= 360;
+	while (angle < 180)
+		angle += 360;
 	return angle;
 }
 
